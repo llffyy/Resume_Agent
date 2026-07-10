@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Job Agent Platform</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">AI</div>
+        <div>
+          <h1>AI Job Agent Platform</h1>
+          <p>JD 驱动的多版本简历工作台</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="statusBadge" class="status-badge">未创建任务</span>
+        <a id="downloadMd" class="ghost-button disabled" href="#">下载 Markdown</a>
+        <a id="downloadDocx" class="primary-button disabled" href="#">下载 Word</a>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <section class="side-card">
+        <div class="section-heading">
+          <span>01</span>
+          <div>
+            <h2>创建任务</h2>
+            <p>上传原始简历和 JD，生成多版本投递简历。</p>
+          </div>
+        </div>
+
+        <form id="taskForm" class="task-form">
+          <label class="field">
+            <span>简历模板</span>
+            <input name="resume_file" type="file" accept=".docx,.pdf,.md,.markdown,.txt" required>
+          </label>
+
+          <label class="field">
+            <span>JD 图片</span>
+            <input name="jd_images" type="file" accept=".png,.jpg,.jpeg" multiple required>
+          </label>
+
+          <label class="field">
+            <span>JD 文本</span>
+            <textarea name="jd_text_override" placeholder="未安装 Tesseract 时，把 JD 文本粘贴在这里；已安装 OCR 可留空。"></textarea>
+          </label>
+
+          <div class="field-grid">
+            <label class="field">
+              <span>岗位名称</span>
+              <input name="job_title" placeholder="AI 应用工程师">
+            </label>
+
+            <label class="field">
+              <span>公司名称</span>
+              <input name="company_name" placeholder="可选">
+            </label>
+          </div>
+
+          <label class="field">
+            <span>投递方向</span>
+            <input name="direction" placeholder="RAG / Agent / 后端 / 视觉">
+          </label>
+
+          <label class="field">
+            <span>目标风格</span>
+            <select name="target_style">
+              <option>AI 应用工程师</option>
+              <option>大模型应用 / RAG</option>
+              <option>AI Agent / 工作流自动化</option>
+              <option>AI 后端工程化</option>
+              <option>AI 视觉 / 遥感智能解译</option>
+            </select>
+          </label>
+
+          <label class="toggle-line">
+            <input name="allow_new_projects" type="checkbox" checked>
+            <span>允许新增可复现项目</span>
+          </label>
+
+          <div class="button-row">
+            <button class="secondary-button" type="submit">创建任务</button>
+            <button class="primary-button" type="button" id="runButton" disabled>运行任务</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="side-card task-meta">
+        <h2>任务信息</h2>
+        <p>当前任务</p>
+        <code id="taskId">-</code>
+      </section>
+    </aside>
+
+    <main class="workspace">
+      <section class="analysis-grid">
+        <article class="metric-card">
+          <span class="metric-label">JD 解析</span>
+          <strong id="jdSummary">等待运行</strong>
+          <button class="text-button" data-drawer="jd">查看详情</button>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">匹配度</span>
+          <strong id="matchSummary">-</strong>
+          <button class="text-button" data-drawer="matching">查看详情</button>
+        </article>
+        <article class="metric-card">
+          <span class="metric-label">缺失技能</span>
+          <strong id="missingSummary">-</strong>
+          <button class="text-button" data-drawer="missing">查看详情</button>
+        </article>
+      </section>
+
+      <section class="builder-card">
+        <div class="builder-head">
+          <div>
+            <h2>多版本简历</h2>
+            <p>每个版本独立定位、独立项目组合、独立 ATS/HR 评价。</p>
+          </div>
+          <div id="versionStats" class="version-stats">尚未生成</div>
+        </div>
+        <nav id="versionTabs" class="version-tabs"></nav>
+        <div id="versionContent" class="empty-state">
+          <h3>等待生成结果</h3>
+          <p>创建任务并运行后，这里会展示 Version A/B/C 以及自动追加的 D/E 版本。</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="detailDialog" class="detail-dialog">
+    <div class="dialog-head">
+      <h3 id="detailTitle">详情</h3>
+      <button id="closeDialog" class="icon-button" type="button">×</button>
+    </div>
+    <pre id="detailBody"></pre>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
