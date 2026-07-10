@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-label="AI Job Agent Platform workbench preview">
+  <rect width="1100" height="620" fill="#f5f7fb"/>
+  <rect x="32" y="28" width="1036" height="64" rx="14" fill="#ffffff" stroke="#e5eaf3"/>
+  <circle cx="68" cy="60" r="18" fill="#2f6bff"/>
+  <text x="96" y="66" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#172033">AI Job Agent Platform</text>
+  <rect x="836" y="45" width="96" height="30" rx="15" fill="#e8f0ff"/>
+  <text x="858" y="65" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#2f6bff">运行中</text>
+  <rect x="946" y="43" width="94" height="34" rx="9" fill="#2f6bff"/>
+  <text x="966" y="65" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff">下载 Word</text>
+
+  <rect x="32" y="116" width="286" height="468" rx="16" fill="#ffffff" stroke="#e5eaf3"/>
+  <text x="56" y="152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#172033">任务输入</text>
+  <rect x="56" y="176" width="238" height="64" rx="10" fill="#f8fbff" stroke="#d8e2f2" stroke-dasharray="7 5"/>
+  <text x="82" y="215" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#526070">上传简历模板 docx/pdf/md</text>
+  <rect x="56" y="256" width="238" height="64" rx="10" fill="#f8fbff" stroke="#d8e2f2" stroke-dasharray="7 5"/>
+  <text x="92" y="295" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#526070">上传 JD 图片</text>
+  <rect x="56" y="340" width="238" height="38" rx="8" fill="#f5f7fb" stroke="#e5eaf3"/>
+  <text x="72" y="365" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#738095">岗位名称 / 公司名称</text>
+  <rect x="56" y="394" width="238" height="38" rx="8" fill="#f5f7fb" stroke="#e5eaf3"/>
+  <text x="72" y="419" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#738095">目标风格：AI 应用工程师</text>
+  <rect x="56" y="462" width="238" height="44" rx="10" fill="#13b981"/>
+  <text x="131" y="490" font-family="Arial, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#ffffff">创建并运行</text>
+
+  <rect x="342" y="116" width="726" height="468" rx="16" fill="#ffffff" stroke="#e5eaf3"/>
+  <text x="366" y="152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#172033">多版本简历工作台</text>
+  <rect x="366" y="174" width="160" height="36" rx="18" fill="#2f6bff"/>
+  <text x="401" y="198" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#ffffff">Version A 通用版</text>
+  <rect x="538" y="174" width="160" height="36" rx="18" fill="#f0f3f9"/>
+  <text x="577" y="198" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#526070">Version B RAG</text>
+  <rect x="710" y="174" width="180" height="36" rx="18" fill="#f0f3f9"/>
+  <text x="745" y="198" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="#526070">Version C Agent</text>
+
+  <rect x="366" y="232" width="206" height="88" rx="12" fill="#f8fbff" stroke="#e5eaf3"/>
+  <text x="386" y="260" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#738095">ATS 分数</text>
+  <text x="386" y="296" font-family="Arial, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#13b981">86</text>
+  <rect x="592" y="232" width="206" height="88" rx="12" fill="#f8fbff" stroke="#e5eaf3"/>
+  <text x="612" y="260" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#738095">项目数量</text>
+  <text x="612" y="296" font-family="Arial, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#2f6bff">8</text>
+  <rect x="818" y="232" width="206" height="88" rx="12" fill="#f8fbff" stroke="#e5eaf3"/>
+  <text x="838" y="260" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#738095">新增项目</text>
+  <text x="838" y="296" font-family="Arial, Microsoft YaHei, sans-serif" font-size="34" font-weight="800" fill="#2f6bff">3</text>
+
+  <rect x="366" y="344" width="314" height="178" rx="12" fill="#ffffff" stroke="#e5eaf3"/>
+  <text x="386" y="374" font-family="Arial, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#172033">项目列表</text>
+  <rect x="386" y="392" width="78" height="24" rx="12" fill="#ecfdf5"/>
+  <text x="407" y="409" font-family="Arial, Microsoft YaHei, sans-serif" font-size="12" fill="#13b981">新增</text>
+  <text x="474" y="410" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#526070">RAG 企业知识库问答系统</text>
+  <rect x="386" y="428" width="78" height="24" rx="12" fill="#ecfdf5"/>
+  <text x="407" y="445" font-family="Arial, Microsoft YaHei, sans-serif" font-size="12" fill="#13b981">新增</text>
+  <text x="474" y="446" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#526070">AI 简历优化智能体平台</text>
+  <rect x="386" y="464" width="78" height="24" rx="12" fill="#eef4ff"/>
+  <text x="407" y="481" font-family="Arial, Microsoft YaHei, sans-serif" font-size="12" fill="#2f6bff">改写</text>
+  <text x="474" y="482" font-family="Arial, Microsoft YaHei, sans-serif" font-size="13" fill="#526070">TTPA-Unet 遥感解译项目</text>
+
+  <rect x="704" y="344" width="320" height="178" rx="12" fill="#172033"/>
+  <text x="724" y="374" font-family="Arial, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Markdown 简历预览</text>
+  <text x="724" y="404" font-family="Consolas, monospace" font-size="12" fill="#b8c2d6">## 项目经历</text>
+  <text x="724" y="430" font-family="Consolas, monospace" font-size="12" fill="#d9e3f5">### RAG 企业知识库问答系统</text>
+  <text x="724" y="456" font-family="Consolas, monospace" font-size="12" fill="#93a4bd">- 技术栈：FastAPI、LangChain...</text>
+  <text x="724" y="482" font-family="Consolas, monospace" font-size="12" fill="#93a4bd">- 核心功能：文档解析、向量检索...</text>
+</svg>

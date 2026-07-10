@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-label="V3 multi-agent workflow">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2f6bff"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#dbe4f0;stroke-width:1.5}
+      .blue{fill:#eef4ff;stroke:#b9cdfd}
+      .green{fill:#ecfdf5;stroke:#a7f3d0}
+      .text{font-family:Arial,Microsoft YaHei,sans-serif;font-size:14px;fill:#172033}
+      .sub{font-family:Arial,Microsoft YaHei,sans-serif;font-size:12px;fill:#61708a}
+      .title{font-family:Arial,Microsoft YaHei,sans-serif;font-size:22px;font-weight:700;fill:#172033}
+      .arrow{stroke:#2f6bff;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1100" height="520" fill="#f5f7fb"/>
+  <text x="42" y="48" class="title">V3 多智能体工作流</text>
+
+  <rect x="42" y="82" width="180" height="72" rx="14" class="blue"/>
+  <text x="70" y="112" class="text">用户输入</text>
+  <text x="70" y="136" class="sub">简历模板 + JD 图片</text>
+
+  <path d="M222 118 H270" class="arrow"/>
+  <rect x="280" y="82" width="180" height="72" rx="14" class="box"/>
+  <text x="312" y="112" class="text">OCR Agent</text>
+  <text x="312" y="136" class="sub">识别 JD 图片文本</text>
+
+  <path d="M460 118 H508" class="arrow"/>
+  <rect x="518" y="82" width="180" height="72" rx="14" class="box"/>
+  <text x="546" y="112" class="text">JD Parser Agent</text>
+  <text x="546" y="136" class="sub">职责 / 技术栈 / 关键词</text>
+
+  <path d="M698 118 H746" class="arrow"/>
+  <rect x="756" y="82" width="180" height="72" rx="14" class="box"/>
+  <text x="782" y="112" class="text">Resume Parser</text>
+  <text x="782" y="136" class="sub">个人信息 immutable</text>
+
+  <path d="M846 154 V202" class="arrow"/>
+  <rect x="756" y="212" width="180" height="72" rx="14" class="box"/>
+  <text x="790" y="242" class="text">Matching Agent</text>
+  <text x="790" y="266" class="sub">匹配度 / 缺失技能</text>
+
+  <path d="M756 248 H698" class="arrow"/>
+  <rect x="518" y="212" width="180" height="72" rx="14" class="box"/>
+  <text x="540" y="242" class="text">GitHub Search</text>
+  <text x="540" y="266" class="sub">开源项目参考方向</text>
+
+  <path d="M518 248 H460" class="arrow"/>
+  <rect x="280" y="212" width="180" height="72" rx="14" class="green"/>
+  <text x="296" y="242" class="text">Project Generator</text>
+  <text x="296" y="266" class="sub">每版本 8 项目 / 3 新增</text>
+
+  <path d="M370 284 V334" class="arrow"/>
+  <rect x="280" y="344" width="180" height="72" rx="14" class="green"/>
+  <text x="300" y="374" class="text">Resume Rewrite</text>
+  <text x="300" y="398" class="sub">生成多版本 Markdown</text>
+
+  <path d="M460 380 H508" class="arrow"/>
+  <rect x="518" y="344" width="180" height="72" rx="14" class="box"/>
+  <text x="552" y="374" class="text">ATS / HR Review</text>
+  <text x="552" y="398" class="sub">评分与约面建议</text>
+
+  <path d="M698 380 H746" class="arrow"/>
+  <rect x="756" y="344" width="180" height="72" rx="14" class="box"/>
+  <text x="784" y="374" class="text">面试 / 学习 / 复现</text>
+  <text x="784" y="398" class="sub">题库、路线、指南</text>
+
+  <path d="M936 380 H984" class="arrow"/>
+  <rect x="994" y="344" width="64" height="72" rx="14" class="blue"/>
+  <text x="1010" y="374" class="text">导出</text>
+  <text x="1007" y="398" class="sub">docx</text>
+</svg>
